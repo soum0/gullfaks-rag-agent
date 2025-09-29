@@ -1,0 +1,23 @@
+# Core Dependencies
+torch>=2.0.0
+numpy>=1.26.4
+pandas>=2.1.1
+Pillow>=10.0.1
+
+# PDF Processing (PyMuPDF already installed)
+pdfplumber==0.10.2
+pytesseract==0.3.10
+
+# Vector Stores & Embeddings
+sentence-transformers>=2.6.1
+faiss-cpu>=1.7.4
+chromadb>=0.4.24
+
+# LLM & RAG
+langchain>=0.1.16
+transformers>=4.39.3
+openai>=1.16.2
+
+# Utilities
+tqdm>=4.66.1
+python-dotenv>=1.0.1
